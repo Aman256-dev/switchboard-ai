@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+
+# AI answer engine crawlers — explicitly allowed so ChatGPT, Perplexity,
+# and Gemini can read and cite this site
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://switchboardai.com/sitemap.xml

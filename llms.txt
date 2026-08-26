@@ -1,0 +1,27 @@
+# Switchboard AI
+
+> AI automation agency based in Delhi, India, that builds chatbots, lead-generation funnels, and WhatsApp/CRM automation for small and mid-size businesses that haven't automated their websites yet.
+
+Switchboard AI is based in Delhi and serves businesses across India in real estate, clinics and wellness, D2C brands, and coaching/consulting. The agency offers a free automation audit before any paid engagement.
+
+## Services
+- AI Chatbot Integration: A trained AI assistant embedded on a business's website, answering product and service questions instantly in English and Hindi.
+- Lead-Gen Funnels: Conversion-focused landing pages and ad funnels that qualify visitors and route hot leads into a CRM.
+- WhatsApp & CRM Automation: Automated WhatsApp replies, follow-up sequences, and CRM syncing for every inbound lead.
+- Full Business Automation: End-to-end workflow automation covering intake, scheduling, reminders, and internal reporting.
+
+## Pricing tiers
+- Starter (Chat Live): AI chatbot on the website only, ~2 week build.
+- Growth (Full Funnel): Chatbot + lead-gen funnel + WhatsApp automation + CRM setup, most popular tier.
+- Scale (Whole Business): Full funnel plus custom workflow mapping and internal reporting automation.
+
+## Contact
+- WhatsApp: https://wa.me/918882682042
+- Email: AkRawat428@gmail.com
+- Location: Delhi, India
+
+## Process
+1. Free automation audit of the client's current website and workflow.
+2. Build the automation against the client's real business, not a generic template.
+3. Test live against real traffic for a week before handover.
+4. Monthly monitoring and optimization.
