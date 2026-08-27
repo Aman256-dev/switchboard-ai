@@ -18,4 +18,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://switchboardai.com/sitemap.xml
+Sitemap: https://aman256-dev.github.io/switchboard-ai/sitemap.xml
