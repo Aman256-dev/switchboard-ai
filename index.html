@@ -7,7 +7,7 @@
 <title>Your AI Employee for Leads, Follow-ups & Bookings | FlowForge AI</title>
 <meta name="description" content="FlowForge AI, Delhi — done-for-you WhatsApp AI reply agents, lead follow-up, booking, and invoicing automation for small businesses that have never automated anything before. No code required. Free automation audit.">
 <meta name="keywords" content="AI automation agency Delhi, WhatsApp AI reply agent, lead follow-up automation, booking automation, invoicing automation, done-for-you AI automation, no-code business automation India">
-<link rel="canonical" href="https://flowforgeai.com/">
+<link rel="canonical" href="https://aman256-dev.github.io/switchboard-ai/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="FlowForge AI">
 <meta name="theme-color" content="#EDE9E0">
@@ -16,14 +16,14 @@
 <meta property="og:site_name" content="FlowForge AI">
 <meta property="og:title" content="Your AI Employee for Leads, Follow-ups & Bookings | FlowForge AI">
 <meta property="og:description" content="Done-for-you WhatsApp AI reply agents, lead follow-up, booking, and invoicing automation for small businesses. No code required. Free automation audit.">
-<meta property="og:url" content="https://flowforgeai.com/">
-<meta property="og:image" content="https://flowforgeai.com/images/og-image.png">
+<meta property="og:url" content="https://aman256-dev.github.io/switchboard-ai/">
+<meta property="og:image" content="https://aman256-dev.github.io/switchboard-ai/images/og-image.png">
 <meta property="og:locale" content="en_IN">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Your AI Employee for Leads, Follow-ups & Bookings | FlowForge AI">
 <meta name="twitter:description" content="Done-for-you WhatsApp AI reply agents, lead follow-up, booking, and invoicing automation for small businesses. No code required.">
-<meta name="twitter:image" content="https://flowforgeai.com/images/og-image.png">
+<meta name="twitter:image" content="https://aman256-dev.github.io/switchboard-ai/images/og-image.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,7 +35,7 @@
   "@type": "ProfessionalService",
   "name": "FlowForge AI",
   "description": "AI automation agency building WhatsApp AI reply agents, lead follow-up automation, booking systems, and invoicing automation for small businesses that have never automated anything before. Fully done-for-you, no code required.",
-  "url": "https://flowforgeai.com/",
+  "url": "https://aman256-dev.github.io/switchboard-ai/",
   "email": "AkRawat428@gmail.com",
   "telephone": "+91-8882682042",
   "address": {"@type": "PostalAddress", "addressLocality": "Delhi", "addressCountry": "IN"},
@@ -1231,6 +1231,21 @@
 </footer>
 
 <script>
+  // --- IMPORTANT: after you deploy leads-webhook.gs as a Google Apps Script Web App, paste its URL here ---
+  // e.g. const SHEET_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycb.../exec";
+  const SHEET_WEBHOOK_URL = ""; // leave blank until you've deployed the Apps Script
+
+  function sendToSheet(payload){
+    if(!SHEET_WEBHOOK_URL) return; // silently skip if not connected yet — never blocks the user
+    try{
+      fetch(SHEET_WEBHOOK_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        body: JSON.stringify(payload)
+      }).catch(() => {});
+    } catch(err) {}
+  }
+
   const progressBar = document.getElementById('scrollProgress');
   function updateProgress(){
     const h = document.documentElement;
@@ -1328,12 +1343,22 @@
     if(business) text += ` from ${business}`;
     text += `. I'd like to automate: ${checked.length ? checked.join(', ') : 'not specified yet'}.`;
     if(message) text += ` ${message}`;
-    return {name, text};
+    return {name, business, services: checked.join(', '), message, text};
   }
 
   enquiryForm.addEventListener('submit', (e) => {
     e.preventDefault();
-    const {text} = buildEnquiryText();
+    const {name, business, services, message, text} = buildEnquiryText();
+    sendToSheet({
+      source: 'Contact Form (WhatsApp)',
+      name: name,
+      contact: '',
+      business: business,
+      score: '',
+      biggestOpportunity: '',
+      recommended: services,
+      message: message
+    });
     window.open(`https://wa.me/918882682042?text=${encodeURIComponent(text)}`, '_blank');
   });
 
@@ -1342,7 +1367,17 @@
       document.getElementById('f-name').reportValidity();
       return;
     }
-    const {name, text} = buildEnquiryText();
+    const {name, business, services, message, text} = buildEnquiryText();
+    sendToSheet({
+      source: 'Contact Form (Email)',
+      name: name,
+      contact: 'AkRawat428@gmail.com (via email)',
+      business: business,
+      score: '',
+      biggestOpportunity: '',
+      recommended: services,
+      message: message
+    });
     const subject = `Automation enquiry from ${name}`;
     const fullMessage = `To: AkRawat428@gmail.com\nSubject: ${subject}\n\n${text}`;
     const emailStatus = document.getElementById('emailStatus');
@@ -1746,6 +1781,18 @@
       text += ` and got a score of ${pct}/100. My biggest opportunity is ${biggestGap ? biggestGap.statusLabel : 'automation'}.`;
       if(missingServices.length > 0) text += ` I'd like help with: ${missingServices.join(', ')}.`;
       text += ` My contact: ${contact}. Please send my custom automation plan.`;
+
+      sendToSheet({
+        source: 'Automation Checker',
+        name: name,
+        contact: contact,
+        business: wizAnswers.business || '',
+        score: pct,
+        biggestOpportunity: biggestGap ? biggestGap.statusLabel : '',
+        recommended: missingServices.join(', '),
+        message: ''
+      });
+
       window.open(`https://wa.me/918882682042?text=${encodeURIComponent(text)}`, '_blank');
     };
   }
