@@ -332,6 +332,7 @@
   .phone-mock .phone-head{display:flex; align-items:center; gap:10px; padding-bottom:14px; border-bottom:1px solid var(--line); font-family:var(--mono); font-size:12px; color:var(--ink-soft);}
   .phone-mock .phone-head .av{width:28px; height:28px; background:var(--steel); flex-shrink:0; display:flex; align-items:center; justify-content:center; color:var(--card); font-weight:700; font-family:var(--display); font-size:13px;}
   .chat-bubble{max-width:82%; padding:10px 14px; font-size:13.5px; line-height:1.4; animation:bubbleIn 0.5s ease both;}
+  .chat-bubble.cb-hidden, .phone-mock .typing.cb-hidden{opacity:0; transform:translateY(8px);}
   .chat-bubble.in{background:var(--paper-deep); align-self:flex-start;}
   .chat-bubble.out{background:var(--ink); color:var(--paper); align-self:flex-end; font-weight:500;}
   @keyframes bubbleIn{from{opacity:0; transform:translateY(8px);}to{opacity:1; transform:none;}}
@@ -376,7 +377,45 @@
   .price-card.featured .cta{background:var(--ink); color:var(--paper);}
   .price-card.featured .cta:hover{background:var(--forge); border-color:var(--forge);}
 
-  /* ---------- reviews ---------- */
+  /* ---------- ROI calculator ---------- */
+  .roi-panel{background:var(--card); border:1px solid var(--line-strong); padding:36px 34px; box-shadow:8px 8px 0 var(--ink); max-width:820px; margin:0 auto;}
+  @media (max-width:600px){.roi-panel{padding:26px 22px;}}
+  .roi-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-bottom:8px;}
+  @media (max-width:640px){.roi-grid{grid-template-columns:1fr;}}
+  .roi-field label{font-family:var(--mono); font-size:11px; color:var(--ink-soft); letter-spacing:0.05em; display:block; margin-bottom:8px;}
+  .roi-field input{width:100%; background:var(--paper); border:1px solid var(--line-strong); padding:12px 14px; color:var(--ink); font-family:var(--mono); font-size:15px;}
+  .roi-field input:focus{outline:none; border-color:var(--steel-bright);}
+  .roi-slider-row{margin:22px 0 6px;}
+  .roi-slider-row label{font-family:var(--mono); font-size:11px; color:var(--ink-soft); letter-spacing:0.05em; display:flex; justify-content:space-between; margin-bottom:10px;}
+  .roi-slider-row label span{color:var(--forge); font-weight:600;}
+  .roi-slider-row input[type=range]{width:100%; accent-color:var(--forge);}
+  .roi-note{font-family:var(--mono); font-size:11px; color:var(--ink-faint); margin-bottom:24px;}
+  .roi-result{margin-top:22px; padding-top:24px; border-top:1px dashed var(--line-strong); display:grid; grid-template-columns:1fr 1fr; gap:16px;}
+  @media (max-width:560px){.roi-result{grid-template-columns:1fr;}}
+  .roi-stat{background:var(--paper-deep); border-left:2px solid var(--forge); padding:18px 20px;}
+  .roi-stat .rl{font-family:var(--mono); font-size:11px; color:var(--ink-soft); letter-spacing:0.05em; margin-bottom:6px;}
+  .roi-stat .rv{font-family:var(--display); font-weight:700; font-size:26px; color:var(--ink);}
+  .roi-cta{margin-top:24px; text-align:center;}
+
+  /* ---------- illustrative example ---------- */
+  .illus-badge{
+    display:inline-block; font-family:var(--mono); font-size:10.5px; letter-spacing:0.06em; color:var(--steel);
+    border:1px solid var(--steel); padding:3px 10px; margin-bottom:18px;
+  }
+  .illus-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line-strong); border:1px solid var(--line-strong);}
+  @media (max-width:760px){.illus-grid{grid-template-columns:repeat(2,1fr);}}
+  .illus-card{background:var(--card); padding:22px 20px;}
+  .illus-card .wk{font-family:var(--mono); font-size:11px; color:var(--ink-faint); margin-bottom:10px;}
+  .illus-card h4{font-family:var(--display); font-weight:700; font-size:16px; margin-bottom:8px; color:var(--ink);}
+  .illus-card p{color:var(--ink-soft); font-size:13px;}
+
+  /* ---------- trust badges row ---------- */
+  .badge-row{display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-top:28px;}
+  .trust-badge{
+    display:flex; align-items:center; gap:8px; font-family:var(--mono); font-size:12px; color:var(--ink);
+    border:1px solid var(--line-strong); padding:9px 16px; background:var(--card);
+  }
+  .trust-badge .tb-icon{color:var(--steel); font-weight:700;}
   .review-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px;}
   @media (max-width:900px){.review-grid{grid-template-columns:1fr; max-width:480px; margin:0 auto;}}
   .review-card{background:var(--card); border:1px solid var(--line-strong); padding:28px 26px; display:flex; flex-direction:column; gap:16px; transition:transform 0.25s ease, box-shadow 0.25s ease;}
@@ -408,6 +447,21 @@
   .contact-form button{grid-column:1 / -1; justify-self:start; margin-top:6px; font-family:var(--mono); font-size:14px; background:var(--ink); color:var(--paper); padding:14px 30px; border:1px solid var(--ink); cursor:pointer; transition:background 0.2s;}
   .contact-form button:hover{background:var(--forge); border-color:var(--forge);}
   .form-note{font-family:var(--mono); font-size:11.5px; color:var(--ink-faint); margin-top:10px; grid-column:1/-1;}
+  .service-picker{display:flex; flex-direction:column; gap:2px; border:1px solid var(--line-strong); background:var(--paper);}
+  .service-opt{display:flex; align-items:flex-start; gap:10px; padding:11px 14px; border-bottom:1px solid var(--line); cursor:pointer; font-size:13.5px; color:var(--ink); transition:background 0.15s;}
+  .service-opt:last-child{border-bottom:none;}
+  .service-opt:hover{background:var(--paper-deep);}
+  .service-opt input{width:16px; height:16px; margin-top:1px; accent-color:var(--forge); flex-shrink:0; cursor:pointer;}
+  #f-custom-text{display:none; margin-top:8px;}
+  #f-custom-text.show{display:block;}
+  .form-actions{grid-column:1/-1; display:flex; gap:12px; flex-wrap:wrap; margin-top:6px;}
+  .form-actions button, .form-actions a{
+    font-family:var(--mono); font-size:13.5px; padding:13px 22px; cursor:pointer; text-align:center; flex:1; min-width:180px;
+  }
+  #sendWhatsapp{background:var(--ink); color:var(--paper); border:1px solid var(--ink); transition:background 0.2s;}
+  #sendWhatsapp:hover{background:var(--forge); border-color:var(--forge);}
+  #sendEmail{background:var(--paper); color:var(--ink); border:1px solid var(--line-strong); transition:border-color 0.2s;}
+  #sendEmail:hover{border-color:var(--steel-bright);}
 
   /* ---------- footer ---------- */
   footer{border-top:1px solid var(--line-strong); padding:40px 0; position:relative; z-index:1;}
@@ -446,6 +500,7 @@
       <a href="#services">Services</a>
       <a href="#industries">Industries</a>
       <a href="#process">Process</a>
+      <a href="#roi">ROI calc</a>
       <a href="#preview">Live demo</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
@@ -714,6 +769,52 @@
 
   <hr class="divider wrap">
 
+  <section id="roi">
+    <div class="wrap">
+      <div class="section-head reveal" style="margin-left:auto; margin-right:auto; text-align:center;">
+        <div class="eyebrow" style="justify-content:center;">Free calculator</div>
+        <h2>What's slow response actually costing you?</h2>
+        <p style="margin:0 auto;">Adjust the numbers to match your business — this updates live.</p>
+      </div>
+      <div class="roi-panel reveal">
+        <div class="roi-grid">
+          <div class="roi-field">
+            <label for="roi-leads">Enquiries per month</label>
+            <input type="number" id="roi-leads" value="100" min="0">
+          </div>
+          <div class="roi-field">
+            <label for="roi-convert">Your conversion rate (%)</label>
+            <input type="number" id="roi-convert" value="20" min="0" max="100">
+          </div>
+          <div class="roi-field">
+            <label for="roi-value">Average deal value (₹)</label>
+            <input type="number" id="roi-value" value="15000" min="0">
+          </div>
+        </div>
+        <div class="roi-slider-row">
+          <label for="roi-lost">% of enquiries lost to slow or missed replies <span id="roi-lost-val">25%</span></label>
+          <input type="range" id="roi-lost" min="5" max="50" value="25">
+        </div>
+        <div class="roi-note">This % is an adjustable estimate, not a fixed fact — set it to whatever matches your own experience. Slower industries (real estate, services) tend to run higher; drag it down if you already respond fast.</div>
+        <div class="roi-result">
+          <div class="roi-stat">
+            <div class="rl">ENQUIRIES LOST / MONTH</div>
+            <div class="rv" id="roi-out-leads">0</div>
+          </div>
+          <div class="roi-stat">
+            <div class="rl">ESTIMATED REVENUE LEFT ON THE TABLE / MONTH</div>
+            <div class="rv" id="roi-out-revenue">₹0</div>
+          </div>
+        </div>
+        <div class="roi-cta">
+          <a href="https://wa.me/918882682042" class="btn-primary">Stop losing these leads →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider wrap">
+
   <section id="preview">
     <div class="wrap">
       <div class="section-head reveal">
@@ -740,6 +841,41 @@
             <div class="bar" style="height:35%"></div><div class="bar" style="height:55%"></div><div class="bar" style="height:40%"></div>
             <div class="bar" style="height:70%"></div><div class="bar" style="height:60%"></div><div class="bar" style="height:85%"></div><div class="bar" style="height:95%"></div>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider wrap">
+
+  <section id="illustration">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="illus-badge">ILLUSTRATIVE EXAMPLE — NOT AN ACTUAL CLIENT RESULT YET</div>
+        <div class="eyebrow">What a typical rollout looks like</div>
+        <h2>Here's how the first month usually plays out</h2>
+        <p>We're a new studio — this is a realistic walkthrough of the process, not a past client's numbers. Ask us for real results once we've completed a few projects together.</p>
+      </div>
+      <div class="illus-grid reveal">
+        <div class="illus-card">
+          <div class="wk">WEEK 1</div>
+          <h4>Audit &amp; mapping</h4>
+          <p>We sit with your enquiry data and find exactly where replies are slow or missed.</p>
+        </div>
+        <div class="illus-card">
+          <div class="wk">WEEK 2</div>
+          <h4>Agent goes live</h4>
+          <p>Your WhatsApp AI reply agent starts handling enquiries alongside your team.</p>
+        </div>
+        <div class="illus-card">
+          <div class="wk">WEEK 3</div>
+          <h4>Tuning</h4>
+          <p>We refine responses based on the real questions customers are actually asking.</p>
+        </div>
+        <div class="illus-card">
+          <div class="wk">WEEK 4</div>
+          <h4>First weekly report</h4>
+          <p>You get your first plain-language summary — enquiries handled, replies sent, time saved.</p>
         </div>
       </div>
     </div>
@@ -796,6 +932,12 @@
           </ul>
           <a href="#contact" class="cta">Talk to us</a>
         </div>
+      </div>
+      <div class="badge-row reveal">
+        <div class="trust-badge"><span class="tb-icon">✓</span>Free audit before you pay anything</div>
+        <div class="trust-badge"><span class="tb-icon">✓</span>No lock-in — cancel anytime</div>
+        <div class="trust-badge"><span class="tb-icon">✓</span>Fully done-for-you, no code needed</div>
+        <div class="trust-badge"><span class="tb-icon">✓</span>Delhi-based team, real WhatsApp support</div>
       </div>
     </div>
   </section>
@@ -862,10 +1004,24 @@
         <form class="contact-form" id="enquiryForm">
           <div><label for="f-name">Name</label><input type="text" id="f-name" required></div>
           <div><label for="f-business">Business name</label><input type="text" id="f-business"></div>
-          <div class="full"><label for="f-service">What do you need automated?</label><input type="text" id="f-service" placeholder="e.g. WhatsApp follow-ups for property leads"></div>
+          <div class="full">
+            <label>What do you need automated?</label>
+            <div class="service-picker">
+              <label class="service-opt"><input type="checkbox" name="f-svc" value="AI reply agent (WhatsApp/Instagram/website chat)"> <span>AI reply agent (WhatsApp / Instagram / website chat)</span></label>
+              <label class="service-opt"><input type="checkbox" name="f-svc" value="Lead follow-up sequences"> <span>Lead follow-up sequences</span></label>
+              <label class="service-opt"><input type="checkbox" name="f-svc" value="Booking &amp; appointment reminders"> <span>Booking &amp; appointment reminders</span></label>
+              <label class="service-opt"><input type="checkbox" name="f-svc" value="Invoicing &amp; payment reminders"> <span>Invoicing &amp; payment reminders</span></label>
+              <label class="service-opt"><input type="checkbox" name="f-svc" value="Weekly business reporting"> <span>Weekly business reporting</span></label>
+              <label class="service-opt"><input type="checkbox" id="f-custom-check"> <span>Something else / not sure yet</span></label>
+            </div>
+            <input type="text" id="f-custom-text" placeholder="Tell us what you have in mind">
+          </div>
           <div class="full"><label for="f-message">Anything else we should know?</label><textarea id="f-message"></textarea></div>
-          <button type="submit">Send enquiry on WhatsApp →</button>
-          <p class="form-note">Opens WhatsApp with your details pre-filled — nothing is sent until you hit send there.</p>
+          <div class="form-actions">
+            <button type="submit" id="sendWhatsapp">Send enquiry on WhatsApp →</button>
+            <button type="button" id="sendEmail">Send enquiry by Email →</button>
+          </div>
+          <p class="form-note">No phone number to share? Use the Email option — nothing is sent until you hit send in WhatsApp or your email app.</p>
         </form>
       </div>
     </div>
@@ -983,18 +1139,106 @@
   }
 
   const enquiryForm = document.getElementById('enquiryForm');
-  enquiryForm.addEventListener('submit', (e) => {
-    e.preventDefault();
+  const customCheck = document.getElementById('f-custom-check');
+  const customText = document.getElementById('f-custom-text');
+
+  customCheck.addEventListener('change', () => {
+    customText.classList.toggle('show', customCheck.checked);
+    if(customCheck.checked) customText.focus();
+  });
+
+  function buildEnquiryText(){
     const name = document.getElementById('f-name').value.trim();
     const business = document.getElementById('f-business').value.trim();
-    const service = document.getElementById('f-service').value.trim();
     const message = document.getElementById('f-message').value.trim();
+    const checked = Array.from(document.querySelectorAll('input[name="f-svc"]:checked')).map(cb => cb.value);
+    if(customCheck.checked && customText.value.trim()) checked.push(customText.value.trim());
+
     let text = `Hi, I'm ${name}`;
     if(business) text += ` from ${business}`;
-    text += `. I'd like to automate: ${service || 'not specified'}.`;
+    text += `. I'd like to automate: ${checked.length ? checked.join(', ') : 'not specified yet'}.`;
     if(message) text += ` ${message}`;
+    return {name, text};
+  }
+
+  enquiryForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const {text} = buildEnquiryText();
     window.open(`https://wa.me/918882682042?text=${encodeURIComponent(text)}`, '_blank');
   });
+
+  document.getElementById('sendEmail').addEventListener('click', () => {
+    if(!document.getElementById('f-name').value.trim()){
+      document.getElementById('f-name').reportValidity();
+      return;
+    }
+    const {name, text} = buildEnquiryText();
+    const subject = `Automation enquiry from ${name}`;
+    window.location.href = `mailto:AkRawat428@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
+  });
+
+  // ROI calculator
+  const roiLeads = document.getElementById('roi-leads');
+  const roiConvert = document.getElementById('roi-convert');
+  const roiValue = document.getElementById('roi-value');
+  const roiLost = document.getElementById('roi-lost');
+  const roiLostVal = document.getElementById('roi-lost-val');
+  const roiOutLeads = document.getElementById('roi-out-leads');
+  const roiOutRevenue = document.getElementById('roi-out-revenue');
+
+  function formatINR(n){
+    return '₹' + Math.round(n).toLocaleString('en-IN');
+  }
+
+  function updateROI(){
+    const leads = Math.max(0, parseFloat(roiLeads.value) || 0);
+    const convert = Math.max(0, Math.min(100, parseFloat(roiConvert.value) || 0));
+    const value = Math.max(0, parseFloat(roiValue.value) || 0);
+    const lostPct = parseFloat(roiLost.value);
+    roiLostVal.textContent = lostPct + '%';
+
+    const leadsLost = leads * (lostPct / 100);
+    const revenueLost = leadsLost * (convert / 100) * value;
+
+    roiOutLeads.textContent = Math.round(leadsLost).toLocaleString('en-IN');
+    roiOutRevenue.textContent = formatINR(revenueLost);
+  }
+  [roiLeads, roiConvert, roiValue, roiLost].forEach(el => {
+    el.addEventListener('input', updateROI);
+  });
+  updateROI();
+
+  // looping chat demo (feels like a live video without needing a video file)
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const demoItems = document.querySelectorAll('.phone-mock .chat-bubble, .phone-mock .typing');
+  function playDemo(){
+    demoItems.forEach(el => { el.style.animation = 'none'; el.classList.add('cb-hidden'); });
+    let delay = 400;
+    demoItems.forEach(el => {
+      setTimeout(() => {
+        el.classList.remove('cb-hidden');
+        el.style.animation = 'bubbleIn 0.5s ease both';
+      }, delay);
+      delay += 850;
+    });
+    return delay;
+  }
+  if(demoItems.length && !prefersReducedMotion){
+    const phoneMockEl = document.querySelector('.phone-mock');
+    let demoLoopId = null;
+    const demoObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if(e.isIntersecting && !demoLoopId){
+          const cycle = playDemo();
+          demoLoopId = setInterval(playDemo, cycle + 2600);
+        } else if(!e.isIntersecting && demoLoopId){
+          clearInterval(demoLoopId);
+          demoLoopId = null;
+        }
+      });
+    }, {threshold:0.4});
+    if(phoneMockEl) demoObserver.observe(phoneMockEl);
+  }
 
   // automation score checker
   const chkBtn = document.getElementById('chkBtn');
