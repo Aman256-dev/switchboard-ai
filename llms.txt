@@ -1,19 +1,20 @@
-# Switchboard AI
+# FlowForge AI
 
-> AI automation agency based in Delhi, India, that builds chatbots, lead-generation funnels, and WhatsApp/CRM automation for small and mid-size businesses that haven't automated their websites yet.
+> AI automation agency based in Delhi that builds WhatsApp AI reply agents, lead follow-up automation, booking systems, and invoicing automation for small businesses that have never automated anything before. Fully done-for-you, no code required.
 
-Switchboard AI is based in Delhi and serves businesses across India in real estate, clinics and wellness, D2C brands, and coaching/consulting. The agency offers a free automation audit before any paid engagement.
+FlowForge AI is based in Delhi and serves small businesses across India in real estate, clinics and wellness, D2C brands, and coaching/consulting. The agency offers a free automation audit before any paid engagement.
 
 ## Services
-- AI Chatbot Integration: A trained AI assistant embedded on a business's website, answering product and service questions instantly in English and Hindi.
-- Lead-Gen Funnels: Conversion-focused landing pages and ad funnels that qualify visitors and route hot leads into a CRM.
-- WhatsApp & CRM Automation: Automated WhatsApp replies, follow-up sequences, and CRM syncing for every inbound lead.
-- Full Business Automation: End-to-end workflow automation covering intake, scheduling, reminders, and internal reporting.
+- AI Reply Agent: An AI agent that replies to customers on WhatsApp, Instagram, and website chat automatically, in English and Hindi.
+- Lead Follow-Up Sequences: Automated multi-day follow-up messages that keep leads warm until they book or buy.
+- Booking & Appointment Reminder Automation: Self-serve booking links with automated reminders that reduce no-shows.
+- Invoicing & Payment Reminder Automation: Automated invoice generation and scheduled payment follow-up reminders.
+- Weekly Business Reporting: A plain-language weekly report summarizing leads, bookings, and revenue activity — no dashboard required.
 
 ## Pricing tiers
-- Starter (Chat Live): AI chatbot on the website only, ~2 week build.
-- Growth (Full Funnel): Chatbot + lead-gen funnel + WhatsApp automation + CRM setup, most popular tier.
-- Scale (Whole Business): Full funnel plus custom workflow mapping and internal reporting automation.
+- Starter: ₹15,000 one-time — one automation of the client's choice.
+- Growth (most chosen): ₹35,000 one-time — three connected automations plus weekly reporting.
+- Full Funnel: custom quote — the entire customer journey automated end to end, scoped after the free audit.
 
 ## Contact
 - WhatsApp: https://wa.me/918882682042
@@ -21,7 +22,7 @@ Switchboard AI is based in Delhi and serves businesses across India in real esta
 - Location: Delhi, India
 
 ## Process
-1. Free automation audit of the client's current website and workflow.
+1. Free automation audit of the client's current workflow.
 2. Build the automation against the client's real business, not a generic template.
 3. Test live against real traffic for a week before handover.
-4. Monthly monitoring and optimization.
+4. Weekly plain-language reporting and ongoing monitoring.
