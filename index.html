@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>AI Automation Agency for Small Businesses | FlowForge AI</title>
+<title>Your AI Employee for Leads, Follow-ups & Bookings | FlowForge AI</title>
 <meta name="description" content="FlowForge AI, Delhi — done-for-you WhatsApp AI reply agents, lead follow-up, booking, and invoicing automation for small businesses that have never automated anything before. No code required. Free automation audit.">
 <meta name="keywords" content="AI automation agency Delhi, WhatsApp AI reply agent, lead follow-up automation, booking automation, invoicing automation, done-for-you AI automation, no-code business automation India">
 <link rel="canonical" href="https://flowforgeai.com/">
@@ -14,14 +14,14 @@
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FlowForge AI">
-<meta property="og:title" content="AI Automation Agency for Small Businesses | FlowForge AI">
+<meta property="og:title" content="Your AI Employee for Leads, Follow-ups & Bookings | FlowForge AI">
 <meta property="og:description" content="Done-for-you WhatsApp AI reply agents, lead follow-up, booking, and invoicing automation for small businesses. No code required. Free automation audit.">
 <meta property="og:url" content="https://flowforgeai.com/">
 <meta property="og:image" content="https://flowforgeai.com/images/og-image.png">
 <meta property="og:locale" content="en_IN">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AI Automation Agency for Small Businesses | FlowForge AI">
+<meta name="twitter:title" content="Your AI Employee for Leads, Follow-ups & Bookings | FlowForge AI">
 <meta name="twitter:description" content="Done-for-you WhatsApp AI reply agents, lead follow-up, booking, and invoicing automation for small businesses. No code required.">
 <meta name="twitter:image" content="https://flowforgeai.com/images/og-image.png">
 
@@ -41,6 +41,7 @@
   "address": {"@type": "PostalAddress", "addressLocality": "Delhi", "addressCountry": "IN"},
   "areaServed": ["Delhi", "IN"],
   "priceRange": "$$",
+  "founder": {"@type": "Person", "name": "Aman Kumar", "jobTitle": "Data Analyst"},
   "makesOffer": [
     {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI Reply Agent", "description": "An AI agent that replies to customers on WhatsApp, Instagram, and website chat automatically."}},
     {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Lead Follow-Up Sequences", "description": "Automated follow-up messages that keep leads warm until they book or buy."}},
@@ -258,6 +259,54 @@
   .gap-item .gb{font-size:13.5px; color:var(--ink);}
   .gap-item .gb b{color:var(--forge);}
   .all-good{padding:14px; background:var(--paper-deep); border-left:2px solid var(--steel); font-size:14px; color:var(--ink); margin-bottom:24px;}
+  .problem-callout{background:var(--paper-deep); border:1px solid var(--forge); padding:16px 18px; margin-bottom:18px;}
+  .problem-callout .pl{font-family:var(--mono); font-size:10.5px; letter-spacing:0.06em; color:var(--forge); margin-bottom:6px;}
+  .problem-callout .pv{font-size:14.5px; color:var(--ink);}
+  .time-saved-callout{display:flex; align-items:baseline; gap:10px; margin-bottom:18px; font-family:var(--mono); font-size:13px; color:var(--ink-soft);}
+  .time-saved-callout .tv{font-family:var(--display); font-weight:700; font-size:24px; color:var(--steel);}
+  .recommend-block{margin-bottom:22px;}
+  .recommend-block .rl{font-family:var(--mono); font-size:11px; color:var(--ink-soft); letter-spacing:0.05em; margin-bottom:10px;}
+  .recommend-tags{display:flex; flex-wrap:wrap; gap:8px;}
+  .recommend-tag{font-family:var(--mono); font-size:11.5px; color:var(--ink); border:1px solid var(--line-strong); background:var(--card); padding:6px 12px;}
+
+  /* ---------- checker wizard ---------- */
+  .wiz-progress{display:flex; gap:5px; margin-bottom:26px;}
+  .wiz-dot{flex:1; height:3px; background:var(--line-strong); transition:background 0.25s;}
+  .wiz-dot.done{background:var(--forge);}
+  .wiz-step-label{font-family:var(--mono); font-size:11px; color:var(--ink-faint); letter-spacing:0.05em; margin-bottom:10px;}
+  .wiz-question{font-family:var(--display); font-weight:700; font-size:21px; color:var(--ink); margin-bottom:22px; line-height:1.25;}
+  .wiz-options{display:flex; flex-direction:column; gap:2px; margin-bottom:22px;}
+  .wiz-opt{
+    display:flex; align-items:center; gap:12px; padding:14px 16px; border:1px solid var(--line-strong);
+    background:var(--paper); cursor:pointer; font-size:14.5px; color:var(--ink); transition:border-color 0.15s, background 0.15s;
+  }
+  .wiz-opt:hover{border-color:var(--steel-bright); background:var(--paper-deep);}
+  .wiz-opt .wo-dot{width:10px; height:10px; border-radius:50%; flex-shrink:0;}
+  .wiz-opt[data-level="manual"] .wo-dot{background:var(--forge);}
+  .wiz-opt[data-level="partial"] .wo-dot{background:#C9A227;}
+  .wiz-opt[data-level="auto"] .wo-dot{background:var(--steel);}
+  .wiz-nav{display:flex; justify-content:space-between; align-items:center;}
+  .wiz-back{font-family:var(--mono); font-size:12.5px; color:var(--ink-faint); cursor:pointer; background:none; border:none; padding:6px 0;}
+  .wiz-back:hover{color:var(--ink);}
+  .wiz-back:disabled{visibility:hidden;}
+  .wiz-biz-input{width:100%; background:var(--paper); border:1px solid var(--line-strong); padding:14px 16px; color:var(--ink); font-family:var(--body); font-size:15px; margin-bottom:18px;}
+  .wiz-biz-input:focus{outline:none; border-color:var(--steel-bright);}
+
+  .status-list{display:flex; flex-direction:column; gap:2px; margin-bottom:22px;}
+  .status-row{display:flex; align-items:center; gap:12px; padding:12px 14px; background:var(--paper-deep); border-left:3px solid var(--line-strong);}
+  .status-row[data-level="manual"]{border-left-color:var(--forge);}
+  .status-row[data-level="partial"]{border-left-color:#C9A227;}
+  .status-row[data-level="auto"]{border-left-color:var(--steel);}
+  .status-row .sr-dot{font-size:13px;}
+  .status-row .sr-label{flex:1; font-size:14px; color:var(--ink);}
+  .status-row .sr-state{font-family:var(--mono); font-size:11px; color:var(--ink-soft); letter-spacing:0.04em;}
+
+  .lead-capture{margin-top:24px; padding-top:22px; border-top:1px dashed var(--line-strong); display:none;}
+  .lead-capture.show{display:block;}
+  .lead-capture-row{display:flex; gap:10px; flex-wrap:wrap;}
+  .lead-capture-row input{flex:1; min-width:180px; background:var(--paper); border:1px solid var(--line-strong); padding:13px 14px; color:var(--ink); font-family:var(--body); font-size:14px;}
+  .lead-capture-row input:focus{outline:none; border-color:var(--steel-bright);}
+  .lead-capture-row button{white-space:nowrap; padding:13px 22px;}
 
   /* ---------- section shell ---------- */
   section{position:relative; z-index:1; padding:88px 0;}
@@ -292,6 +341,22 @@
   .industry-card h4{font-family:var(--display); font-weight:700; font-size:18px; margin-bottom:8px; color:var(--ink);}
   .industry-card p{color:var(--ink-soft); font-size:13.5px;}
 
+  .example-tabs{display:flex; flex-wrap:wrap; gap:8px; margin:36px 0 20px;}
+  .example-tab{
+    font-family:var(--mono); font-size:12.5px; color:var(--ink-soft); background:var(--card);
+    border:1px solid var(--line-strong); padding:9px 16px; cursor:pointer; transition:all 0.2s;
+  }
+  .example-tab:hover{border-color:var(--steel-bright); color:var(--ink);}
+  .example-tab.active{background:var(--ink); color:var(--paper); border-color:var(--ink);}
+  .example-panel{background:var(--card); border:1px solid var(--line-strong); padding:30px 32px; box-shadow:6px 6px 0 var(--line-strong);}
+  @media (max-width:600px){.example-panel{padding:22px 20px;}}
+  .example-panel .ex-industry{font-family:var(--mono); font-size:11px; color:var(--forge); letter-spacing:0.06em; margin-bottom:12px;}
+  .example-panel .ex-flow{display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:20px; font-size:14px; color:var(--ink);}
+  .example-panel .ex-flow .ex-step{background:var(--paper-deep); padding:7px 12px; border:1px solid var(--line);}
+  .example-panel .ex-flow .ex-arrow{color:var(--ink-faint);}
+  .example-panel .ex-outcome{font-size:14.5px; color:var(--ink-soft); line-height:1.6;}
+  .example-panel .ex-outcome b{color:var(--ink);}
+
   /* ---------- why us ---------- */
   .why-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:24px;}
   @media (max-width:900px){.why-grid{grid-template-columns:repeat(2,1fr);}}
@@ -299,6 +364,21 @@
   .why-card .num{font-family:var(--mono); font-size:12px; color:var(--forge); margin-bottom:12px; display:block;}
   .why-card h4{font-family:var(--display); font-weight:700; font-size:18px; margin-bottom:8px; line-height:1.15; color:var(--ink);}
   .why-card p{color:var(--ink-soft); font-size:13.5px;}
+
+  /* ---------- founder ---------- */
+  .founder-panel{display:grid; grid-template-columns:auto 1fr; gap:32px; align-items:flex-start; background:var(--card); border:1px solid var(--line-strong); padding:36px; box-shadow:8px 8px 0 var(--ink);}
+  @media (max-width:640px){.founder-panel{grid-template-columns:1fr; text-align:center;}}
+  .founder-avatar{
+    width:84px; height:84px; background:var(--steel); color:var(--card); flex-shrink:0;
+    display:flex; align-items:center; justify-content:center; font-family:var(--display); font-weight:700; font-size:30px;
+    margin:0 auto;
+  }
+  .founder-name{font-family:var(--display); font-weight:700; font-size:22px; color:var(--ink); margin-bottom:4px;}
+  .founder-title{font-family:var(--mono); font-size:12px; color:var(--ink-faint); letter-spacing:0.04em; margin-bottom:16px;}
+  .founder-bio{color:var(--ink-soft); font-size:15px; line-height:1.6; margin-bottom:20px;}
+  .skill-row{display:flex; flex-wrap:wrap; gap:10px;}
+  @media (max-width:640px){.skill-row{justify-content:center;}}
+  .skill-pill{font-family:var(--mono); font-size:11.5px; color:var(--steel); border:1px solid var(--steel); padding:5px 12px;}
 
   /* ---------- process (real sequence, numbering justified) ---------- */
   .cable-run{position:relative; padding-left:2px;}
@@ -352,6 +432,23 @@
   .dash-graph .bar{flex:1; background:var(--steel); animation:barGrow 1s ease both;}
   .dash-graph .bar:nth-child(even){background:var(--forge);}
   @keyframes barGrow{from{transform:scaleY(0); transform-origin:bottom;}to{transform:scaleY(1);}}
+
+  /* ---------- workflow visualizer ---------- */
+  .flow-viz{background:var(--card); border:1px solid var(--line-strong); padding:36px 30px; overflow-x:auto;}
+  @media (max-width:600px){.flow-viz{padding:26px 18px;}}
+  .flow-track{display:flex; align-items:center; gap:0; min-width:820px;}
+  .flow-node{
+    display:flex; flex-direction:column; align-items:center; gap:8px; text-align:center; width:110px; flex-shrink:0;
+  }
+  .flow-node .fn-icon{
+    width:52px; height:52px; border-radius:50%; background:var(--paper); border:2px solid var(--line-strong);
+    display:flex; align-items:center; justify-content:center; font-size:20px; transition:border-color 0.3s, background 0.3s, transform 0.3s;
+  }
+  .flow-node.active .fn-icon{border-color:var(--forge); background:var(--paper-deep); transform:scale(1.1); box-shadow:0 0 0 4px rgba(196,64,28,0.12);}
+  .flow-node .fn-label{font-family:var(--mono); font-size:10.5px; color:var(--ink-soft); line-height:1.3;}
+  .flow-node.active .fn-label{color:var(--ink); font-weight:500;}
+  .flow-connector{flex:1; height:2px; background:var(--line-strong); position:relative; margin:0 -2px; top:-22px; min-width:24px;}
+  .flow-connector .fc-fill{position:absolute; inset:0; background:var(--forge); width:0%; transition:width 0.4s ease;}
 
   /* ---------- pricing ---------- */
   .pricing-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px;}
@@ -499,6 +596,7 @@
       <a href="#checker">Check my site</a>
       <a href="#services">Services</a>
       <a href="#industries">Industries</a>
+      <a href="#founder">Founder</a>
       <a href="#process">Process</a>
       <a href="#roi">ROI calc</a>
       <a href="#preview">Live demo</a>
@@ -512,9 +610,9 @@
 <main>
   <section class="hero wrap">
     <div>
-      <div class="eyebrow">For businesses that have never automated anything</div>
-      <h1>We build the AI<br>agents that reply,<br>follow up, and get<br>you <span class="flip">paid</span>.</h1>
-      <p class="lede">FlowForge AI sets up WhatsApp AI reply agents, lead follow-ups, booking reminders, and invoicing automation — fully done-for-you, no code required.</p>
+      <div class="eyebrow">Available 24/7 — never calls in sick</div>
+      <h1>Your <span class="flip">AI Employee</span><br>for leads, follow-ups<br>&amp; bookings.</h1>
+      <p class="lede">Never miss a lead. Never forget a follow-up. FlowForge AI handles the repetitive work — done-for-you, no code required.</p>
       <div class="hero-ctas">
         <a href="#contact" class="btn-primary">Get a free automation audit →</a>
         <a href="#services" class="btn-secondary">See what we automate</a>
@@ -553,32 +651,34 @@
   <section id="checker">
     <div class="wrap">
       <div class="section-head reveal" style="margin-left:auto; margin-right:auto; text-align:center;">
-        <div class="eyebrow" style="justify-content:center;">Free tool — 20 seconds</div>
-        <h2>How automated is your website, really?</h2>
-        <p style="margin:0 auto;">Answer honestly — most small businesses are more manual than they think.</p>
+        <div class="eyebrow" style="justify-content:center;">Free tool — 60 seconds</div>
+        <h2>Get your custom automation plan</h2>
+        <p style="margin:0 auto;">6 quick questions — answer honestly, most small businesses are more manual than they think.</p>
       </div>
       <div class="checker-panel reveal">
-        <div class="checker-input">
-          <label for="chk-url">Your website or business name (optional)</label>
-          <input type="text" id="chk-url" placeholder="e.g. yourbusiness.com or your business name">
-        </div>
-        <div class="checker-list">
-          <label class="chk-item"><input type="checkbox" data-gap="Leads texting after hours or on weekends get no reply — most won't wait till morning."> <span>We reply on WhatsApp instantly, even at night or on weekends</span></label>
-          <label class="chk-item"><input type="checkbox" data-gap="Visitors who land on the site with a question just leave if no one's free to chat."> <span>We have a chatbot or AI assistant answering questions on our website</span></label>
-          <label class="chk-item"><input type="checkbox" data-gap="No-shows quietly eat into the calendar every single week."> <span>Bookings get automatic confirmations and reminders</span></label>
-          <label class="chk-item"><input type="checkbox" data-gap="Payments get delayed because reminders depend on someone remembering to send them."> <span>Invoices and payment reminders go out automatically</span></label>
-          <label class="chk-item"><input type="checkbox" data-gap="Leads who don't reply right away are usually never followed up with — and quietly lost."> <span>Leads who go quiet get an automatic follow-up sequence</span></label>
-          <label class="chk-item"><input type="checkbox" data-gap="Without a weekly number, it's easy to be busy without actually knowing if enquiries are up or down."> <span>We get a clear weekly report of enquiries, bookings &amp; payments</span></label>
-        </div>
-        <button id="chkBtn" class="btn-primary" type="button">Check my automation score →</button>
+        <div class="wiz-progress" id="wizProgress"></div>
+
+        <div id="wizStepArea"></div>
 
         <div class="checker-result" id="chkResult" hidden>
           <div class="score-row">
             <div class="score-circle" id="scoreCircle" style="--pct:0;"><span id="scoreNum">0</span><span class="pct">%</span></div>
             <div class="score-text" id="scoreText"></div>
           </div>
-          <div id="gapWrap"></div>
-          <a href="https://wa.me/918882682042" id="chkCta" class="btn-primary" style="width:100%; justify-content:center;">Get my free automation audit →</a>
+          <div class="status-list" id="statusList"></div>
+          <div id="biggestProblemWrap"></div>
+          <div id="timeSavedWrap"></div>
+          <div id="recommendWrap"></div>
+          <button id="planBtn" class="btn-primary" type="button" style="width:100%; justify-content:center;">Get My Custom Automation Plan →</button>
+
+          <div class="lead-capture" id="leadCapture">
+            <div class="wiz-step-label">WHERE SHOULD WE SEND YOUR PLAN?</div>
+            <div class="lead-capture-row">
+              <input type="text" id="lead-name" placeholder="Your name">
+              <input type="text" id="lead-contact" placeholder="WhatsApp number or email">
+              <button id="leadSendBtn" class="btn-primary" type="button">Send my plan →</button>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -694,6 +794,18 @@
           <p>Law firms, agencies, and consultancies automating intake and client onboarding.</p>
         </div>
       </div>
+
+      <div class="reveal">
+        <div class="example-tabs" id="exampleTabs">
+          <button class="example-tab active" data-ex="realestate">🏠 Real Estate</button>
+          <button class="example-tab" data-ex="clinic">🏥 Clinics</button>
+          <button class="example-tab" data-ex="salon">💇 Salons</button>
+          <button class="example-tab" data-ex="coaching">🎓 Coaching</button>
+          <button class="example-tab" data-ex="d2c">🛍️ D2C</button>
+          <button class="example-tab" data-ex="professional">⚖️ Professional</button>
+        </div>
+        <div class="example-panel" id="examplePanel"></div>
+      </div>
     </div>
   </section>
 
@@ -715,6 +827,33 @@
         <div class="why-card reveal"><span class="num">06</span><h4>Tested before handover</h4><p>Every automation runs against real traffic for a week before you take the wheel.</p></div>
         <div class="why-card reveal"><span class="num">07</span><h4>Ongoing optimization</h4><p>Monthly check-ins to tighten the funnel as your business grows.</p></div>
         <div class="why-card reveal"><span class="num">08</span><h4>You own what we build</h4><p>No lock-in — the automation and its data stay yours.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider wrap">
+
+  <section id="founder">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Who's behind this</div>
+        <h2>Built by someone who works with data every day</h2>
+      </div>
+      <div class="founder-panel reveal">
+        <div class="founder-avatar">AK</div>
+        <div>
+          <div class="founder-name">Aman Kumar</div>
+          <div class="founder-title">Founder, FlowForge AI — Data Analyst, 6+ years</div>
+          <p class="founder-bio">FlowForge AI is built and run by Aman Kumar, a data analyst with over 6 years of hands-on experience turning raw business data into decisions — using Python, SQL, Power BI, and applied AI &amp; machine learning. That background is exactly what automation needs: it's not just about connecting a chatbot to WhatsApp, it's about understanding how leads actually move through your business, where the numbers point, and what's worth automating first. Every automation FlowForge builds is grounded in that same data-first thinking.</p>
+          <div class="skill-row">
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">SQL</span>
+            <span class="skill-pill">Power BI</span>
+            <span class="skill-pill">Machine Learning</span>
+            <span class="skill-pill">Applied AI</span>
+            <span class="skill-pill">6+ Years Data Analysis</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -841,6 +980,37 @@
             <div class="bar" style="height:35%"></div><div class="bar" style="height:55%"></div><div class="bar" style="height:40%"></div>
             <div class="bar" style="height:70%"></div><div class="bar" style="height:60%"></div><div class="bar" style="height:85%"></div><div class="bar" style="height:95%"></div>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider wrap">
+
+  <section id="workflow">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Under the hood</div>
+        <h2>What actually happens behind the scenes</h2>
+        <p>One connected chain — not six separate tools you have to stitch together yourself.</p>
+      </div>
+      <div class="flow-viz reveal">
+        <div class="flow-track" id="flowTrack">
+          <div class="flow-node" data-fn><div class="fn-icon">👤</div><div class="fn-label">Customer</div></div>
+          <div class="flow-connector"><div class="fc-fill"></div></div>
+          <div class="flow-node" data-fn><div class="fn-icon">💬</div><div class="fn-label">WhatsApp AI</div></div>
+          <div class="flow-connector"><div class="fc-fill"></div></div>
+          <div class="flow-node" data-fn><div class="fn-icon">🎯</div><div class="fn-label">Lead Qualification</div></div>
+          <div class="flow-connector"><div class="fc-fill"></div></div>
+          <div class="flow-node" data-fn><div class="fn-icon">🗂️</div><div class="fn-label">CRM / Sheet</div></div>
+          <div class="flow-connector"><div class="fc-fill"></div></div>
+          <div class="flow-node" data-fn><div class="fn-icon">🔁</div><div class="fn-label">Follow-up</div></div>
+          <div class="flow-connector"><div class="fc-fill"></div></div>
+          <div class="flow-node" data-fn><div class="fn-icon">📅</div><div class="fn-label">Booking</div></div>
+          <div class="flow-connector"><div class="fc-fill"></div></div>
+          <div class="flow-node" data-fn><div class="fn-icon">⏰</div><div class="fn-label">Reminder</div></div>
+          <div class="flow-connector"><div class="fc-fill"></div></div>
+          <div class="flow-node" data-fn><div class="fn-icon">📊</div><div class="fn-label">Weekly Report</div></div>
         </div>
       </div>
     </div>
@@ -1251,59 +1421,338 @@
     if(phoneMockEl) demoObserver.observe(phoneMockEl);
   }
 
-  // automation score checker
-  const chkBtn = document.getElementById('chkBtn');
-  const chkResult = document.getElementById('chkResult');
-  const scoreCircle = document.getElementById('scoreCircle');
-  const scoreNum = document.getElementById('scoreNum');
-  const scoreText = document.getElementById('scoreText');
-  const gapWrap = document.getElementById('gapWrap');
-  const chkCta = document.getElementById('chkCta');
-  const chkItems = document.querySelectorAll('.chk-item input[type="checkbox"]');
+  // workflow visualizer — sequential highlight animation
+  const flowTrack = document.getElementById('flowTrack');
+  if(flowTrack && !prefersReducedMotion){
+    const flowNodes = flowTrack.querySelectorAll('.flow-node');
+    const flowFills = flowTrack.querySelectorAll('.fc-fill');
+    let flowStep = -1;
+    let flowIntervalId = null;
+    function stepFlow(){
+      flowStep = (flowStep + 1) % flowNodes.length;
+      flowNodes.forEach((n, i) => n.classList.toggle('active', i <= flowStep));
+      flowFills.forEach((f, i) => { f.style.width = (i < flowStep) ? '100%' : (i === flowStep ? '100%' : '0%'); });
+      if(flowStep === flowNodes.length - 1){
+        setTimeout(() => {
+          flowStep = -1;
+          flowNodes.forEach(n => n.classList.remove('active'));
+          flowFills.forEach(f => f.style.width = '0%');
+        }, 1400);
+      }
+    }
+    const flowObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if(e.isIntersecting && !flowIntervalId){
+          stepFlow();
+          flowIntervalId = setInterval(stepFlow, 550);
+        } else if(!e.isIntersecting && flowIntervalId){
+          clearInterval(flowIntervalId);
+          flowIntervalId = null;
+        }
+      });
+    }, {threshold:0.4});
+    flowObserver.observe(flowTrack);
+  }
 
-  chkBtn.addEventListener('click', () => {
-    const total = chkItems.length;
-    let checked = 0;
-    const gaps = [];
-    chkItems.forEach(cb => {
-      if(cb.checked){ checked++; } else { gaps.push(cb.getAttribute('data-gap')); }
+  // industry example tabs
+  const industryExamples = {
+    realestate: {
+      label: 'REAL ESTATE — "Is anything under ₹80L in Dwarka?"',
+      flow: ['Enquiry on WhatsApp', 'AI qualifies budget &amp; location', 'Matching listings sent', 'Site visit booked'],
+      outcome: 'Instead of a buyer waiting hours for a callback, they get matched listings and a booking slot <b>within seconds</b> — any time of day.'
+    },
+    clinic: {
+      label: 'CLINICS — "Do you have a slot tomorrow evening?"',
+      flow: ['Patient messages on WhatsApp', 'AI checks availability', 'Slot confirmed', 'Reminder sent 1 day before'],
+      outcome: 'Front desk isn\'t interrupted for every booking, and <b>no-shows drop</b> because reminders go out automatically.'
+    },
+    salon: {
+      label: 'SALONS — "Can I book a haircut for Saturday?"',
+      flow: ['DM or WhatsApp enquiry', 'AI shares open slots', 'Client picks a time', 'Reminder + rebooking nudge'],
+      outcome: 'Stylists stop losing chair-time to no-shows, and regulars get an automatic nudge to <b>rebook before they drift away</b>.'
+    },
+    coaching: {
+      label: 'COACHING/EDUCATION — "What batches are open right now?"',
+      flow: ['Enquiry about a course', 'AI shares batch &amp; fee details', 'Discovery call booked', 'Follow-up if they go quiet'],
+      outcome: 'Every admission enquiry gets an instant, accurate answer — and the ones who don\'t book right away still get <b>followed up automatically</b>.'
+    },
+    d2c: {
+      label: 'D2C — "Where\'s my order?"',
+      flow: ['Customer messages on WhatsApp', 'AI checks order status', 'Answer sent instantly', 'Cart-recovery follow-up if abandoned'],
+      outcome: 'Support tickets for simple order questions <b>disappear</b>, and abandoned carts get a gentle automatic nudge back.'
+    },
+    professional: {
+      label: 'PROFESSIONAL SERVICES — "I need help with a contract review"',
+      flow: ['Enquiry via website chat', 'AI captures the request &amp; details', 'Routed to the right person', 'Follow-up if no response in 24h'],
+      outcome: 'Every enquiry gets logged and routed properly — <b>nothing falls through the cracks</b> between inbox, WhatsApp, and calls.'
+    }
+  };
+
+  const exampleTabs = document.getElementById('exampleTabs');
+  const examplePanel = document.getElementById('examplePanel');
+
+  function renderExample(key){
+    const ex = industryExamples[key];
+    if(!ex || !examplePanel) return;
+    examplePanel.innerHTML = `
+      <div class="ex-industry">${ex.label}</div>
+      <div class="ex-flow">${ex.flow.map((step, i) => `<span class="ex-step">${step}</span>${i < ex.flow.length-1 ? '<span class="ex-arrow">→</span>' : ''}`).join('')}</div>
+      <div class="ex-outcome">${ex.outcome}</div>
+    `;
+  }
+
+  if(exampleTabs){
+    exampleTabs.addEventListener('click', (e) => {
+      const btn = e.target.closest('.example-tab');
+      if(!btn) return;
+      exampleTabs.querySelectorAll('.example-tab').forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+      renderExample(btn.getAttribute('data-ex'));
     });
-    const pct = Math.round((checked / total) * 100);
+    renderExample('realestate');
+  }
 
+  // ===== automation score checker — multi-step wizard funnel =====
+  const wizSteps = [
+    {
+      key: 'business',
+      label: 'STEP 1 OF 6',
+      question: "What's your business?",
+      type: 'text',
+      placeholder: 'e.g. Real estate agency, clinic, salon…'
+    },
+    {
+      key: 'replies',
+      label: 'STEP 2 OF 6',
+      question: 'How do you handle WhatsApp & chat replies?',
+      statusLabel: 'WhatsApp / Chat Support',
+      service: 'AI Reply Agent', hours: 4,
+      gap: "Leads texting after hours or on weekends get no reply — most won't wait till morning.",
+      options: [
+        {level:'manual', text:'I (or my team) reply to everything myself'},
+        {level:'partial', text:"Sometimes automated, but I still jump in a lot"},
+        {level:'auto', text:'An AI or auto-responder handles it'}
+      ]
+    },
+    {
+      key: 'followup',
+      label: 'STEP 3 OF 6',
+      question: 'How do you follow up with leads who go quiet?',
+      statusLabel: 'Lead Follow-Up',
+      service: 'Lead Follow-Up Sequences', hours: 3,
+      gap: "Leads who don't reply right away are usually never followed up with — and quietly lost.",
+      options: [
+        {level:'manual', text:"I try to remember to follow up manually"},
+        {level:'partial', text:'I follow up sometimes, but it\'s inconsistent'},
+        {level:'auto', text:'Automatic follow-up sequences run on their own'}
+      ]
+    },
+    {
+      key: 'booking',
+      label: 'STEP 4 OF 6',
+      question: 'How do customers book appointments with you?',
+      statusLabel: 'Appointment Booking',
+      service: 'Booking &amp; Appointment Reminders', hours: 2,
+      gap: 'No-shows quietly eat into the calendar every single week.',
+      options: [
+        {level:'manual', text:'Back-and-forth calls or messages to find a slot'},
+        {level:'partial', text:'A booking link exists, but reminders are manual'},
+        {level:'auto', text:'Self-serve booking with automatic reminders'}
+      ]
+    },
+    {
+      key: 'payments',
+      label: 'STEP 5 OF 6',
+      question: 'How do you handle invoicing & payment reminders?',
+      statusLabel: 'Invoicing & Payments',
+      service: 'Invoicing &amp; Payment Reminders', hours: 2,
+      gap: 'Payments get delayed because reminders depend on someone remembering to send them.',
+      options: [
+        {level:'manual', text:'I send invoices and reminders manually'},
+        {level:'partial', text:'Invoices are templated, but reminders are manual'},
+        {level:'auto', text:'Invoices and reminders go out automatically'}
+      ]
+    },
+    {
+      key: 'reporting',
+      label: 'STEP 6 OF 6',
+      question: 'How do you track weekly enquiries & performance?',
+      statusLabel: 'Weekly Reporting',
+      service: 'Weekly Business Reporting', hours: 1,
+      gap: "Without a weekly number, it's easy to be busy without actually knowing if enquiries are up or down.",
+      options: [
+        {level:'manual', text:"I don't really track it — just a gut feeling"},
+        {level:'partial', text:'I check numbers occasionally, manually'},
+        {level:'auto', text:'A clear weekly report lands automatically'}
+      ]
+    }
+  ];
+
+  const levelScore = {manual: 0, partial: 0.5, auto: 1};
+  const levelDot = {manual: '🔴', partial: '🟡', auto: '🟢'};
+  const levelState = {manual: 'MANUAL', partial: 'PARTIALLY AUTOMATED', auto: 'AUTOMATED'};
+
+  let wizIndex = 0;
+  const wizAnswers = {};
+
+  const wizProgress = document.getElementById('wizProgress');
+  const wizStepArea = document.getElementById('wizStepArea');
+  const chkResult = document.getElementById('chkResult');
+
+  function renderProgress(){
+    wizProgress.innerHTML = wizSteps.map((s, i) => `<div class="wiz-dot ${i < wizIndex ? 'done' : ''}"></div>`).join('');
+  }
+
+  function renderStep(){
+    if(wizIndex >= wizSteps.length){
+      wizStepArea.innerHTML = '';
+      renderResult();
+      return;
+    }
+    chkResult.hidden = true;
+    const step = wizSteps[wizIndex];
+    renderProgress();
+
+    let bodyHtml = '';
+    if(step.type === 'text'){
+      bodyHtml = `<input type="text" class="wiz-biz-input" id="wizBizInput" placeholder="${step.placeholder}" value="${wizAnswers.business || ''}">
+        <div class="wiz-nav">
+          <button class="wiz-back" id="wizBack" ${wizIndex === 0 ? 'disabled' : ''} type="button">← Back</button>
+          <button class="btn-primary" id="wizNext" type="button">Next →</button>
+        </div>`;
+    } else {
+      bodyHtml = `<div class="wiz-options">${step.options.map(opt => `
+          <div class="wiz-opt" data-level="${opt.level}"><span class="wo-dot"></span>${opt.text}</div>
+        `).join('')}</div>
+        <div class="wiz-nav">
+          <button class="wiz-back" id="wizBack" type="button">← Back</button>
+          <span></span>
+        </div>`;
+    }
+
+    wizStepArea.innerHTML = `
+      <div class="wiz-step-label">${step.label}</div>
+      <div class="wiz-question">${step.question}</div>
+      ${bodyHtml}
+    `;
+
+    document.getElementById('wizBack').addEventListener('click', () => {
+      if(wizIndex > 0){ wizIndex--; renderStep(); }
+    });
+
+    if(step.type === 'text'){
+      document.getElementById('wizNext').addEventListener('click', () => {
+        wizAnswers.business = document.getElementById('wizBizInput').value.trim();
+        wizIndex++;
+        renderStep();
+      });
+    } else {
+      wizStepArea.querySelectorAll('.wiz-opt').forEach(el => {
+        el.addEventListener('click', () => {
+          wizAnswers[step.key] = el.getAttribute('data-level');
+          wizIndex++;
+          renderStep();
+        });
+      });
+    }
+  }
+
+  function renderResult(){
+    const scoredSteps = wizSteps.filter(s => s.type !== 'text');
+    let sum = 0;
+    let totalHours = 0;
+    const missingServices = [];
+    let biggestGap = null;
+    let biggestGapScore = 2;
+
+    scoredSteps.forEach(s => {
+      const level = wizAnswers[s.key] || 'manual';
+      sum += levelScore[level];
+      if(level !== 'auto'){
+        totalHours += s.hours * (level === 'manual' ? 1 : 0.5);
+        if(!missingServices.includes(s.service)) missingServices.push(s.service);
+      }
+      const thisScore = levelScore[level];
+      if(thisScore < biggestGapScore){
+        biggestGapScore = thisScore;
+        biggestGap = s;
+      }
+    });
+
+    const pct = Math.round((sum / scoredSteps.length) * 100);
+
+    document.getElementById('scoreNum').textContent = 0;
+    document.getElementById('scoreCircle').style.setProperty('--pct', 0);
     let animPct = 0;
     const duration = 700;
     const start = performance.now();
     function tick(now){
       const p = Math.min((now - start) / duration, 1);
       animPct = Math.round(p * pct);
-      scoreNum.textContent = animPct;
-      scoreCircle.style.setProperty('--pct', animPct);
+      document.getElementById('scoreNum').textContent = animPct;
+      document.getElementById('scoreCircle').style.setProperty('--pct', animPct);
       if(p < 1) requestAnimationFrame(tick);
     }
     requestAnimationFrame(tick);
 
     let msg;
-    if(pct <= 30) msg = "Your website is running almost entirely manual. You're likely losing leads every single day without realizing it.";
-    else if(pct <= 70) msg = "You've automated a few things, but the gaps below are still quietly costing you leads and time.";
-    else msg = "You're ahead of most small businesses. A couple of gaps remain — closing them is usually quick.";
-    scoreText.textContent = msg;
+    if(pct <= 30) msg = `Your automation score: ${pct}/100. Running almost entirely manual — you're likely losing leads every single day without realizing it.`;
+    else if(pct <= 70) msg = `Your automation score: ${pct}/100. A few things are automated, but the gaps below are still quietly costing you leads and time.`;
+    else msg = `Your automation score: ${pct}/100. You're ahead of most small businesses — a couple of gaps remain.`;
+    document.getElementById('scoreText').textContent = msg;
 
-    if(gaps.length === 0){
-      gapWrap.innerHTML = '<div class="all-good">Nice — you have the essentials covered. A free audit can still find quick wins.</div>';
+    document.getElementById('statusList').innerHTML = scoredSteps.map(s => {
+      const level = wizAnswers[s.key] || 'manual';
+      return `<div class="status-row" data-level="${level}"><span class="sr-dot">${levelDot[level]}</span><span class="sr-label">${s.statusLabel}</span><span class="sr-state">${levelState[level]}</span></div>`;
+    }).join('');
+
+    if(biggestGap){
+      document.getElementById('biggestProblemWrap').innerHTML = `<div class="problem-callout"><div class="pl">BIGGEST OPPORTUNITY</div><div class="pv">${biggestGap.statusLabel} — ${biggestGap.gap}</div></div>`;
     } else {
-      gapWrap.innerHTML = '<div class="gap-list">' + gaps.map(g => `<div class="gap-item"><span class="gt">GAP</span><span class="gb">${g}</span></div>`).join('') + '</div>';
+      document.getElementById('biggestProblemWrap').innerHTML = '';
     }
 
-    const urlVal = document.getElementById('chk-url').value.trim();
-    let waText = `Hi, I checked my automation score and got ${pct}%`;
-    if(urlVal) waText += ` for ${urlVal}`;
-    waText += `. I'd like the free automation audit.`;
-    chkCta.href = `https://wa.me/918882682042?text=${encodeURIComponent(waText)}`;
+    if(totalHours > 0){
+      document.getElementById('timeSavedWrap').innerHTML = `<div class="time-saved-callout"><span class="tv">~${Math.round(totalHours)}</span><span>hours/week you could get back — a rough estimate, not a guarantee</span></div>`;
+    } else {
+      document.getElementById('timeSavedWrap').innerHTML = '';
+    }
+
+    if(missingServices.length > 0){
+      document.getElementById('recommendWrap').innerHTML = `<div class="recommend-block"><div class="rl">SWITCHBOARD RECOMMENDATION — AUTOMATE:</div><div class="recommend-tags">${missingServices.map(s => `<span class="recommend-tag">${s}</span>`).join('')}</div></div>`;
+    } else {
+      document.getElementById('recommendWrap').innerHTML = '<div class="all-good">Nice — you have the essentials covered. A free audit can still find quick wins.</div>';
+    }
 
     chkResult.hidden = false;
     chkResult.scrollIntoView({behavior:'smooth', block:'nearest'});
-  });
+
+    const planBtn = document.getElementById('planBtn');
+    const leadCapture = document.getElementById('leadCapture');
+    planBtn.onclick = () => {
+      leadCapture.classList.add('show');
+      leadCapture.scrollIntoView({behavior:'smooth', block:'nearest'});
+    };
+
+    document.getElementById('leadSendBtn').onclick = () => {
+      const name = document.getElementById('lead-name').value.trim();
+      const contact = document.getElementById('lead-contact').value.trim();
+      if(!name || !contact){
+        alert('Please add your name and a WhatsApp number or email so we can send your plan.');
+        return;
+      }
+      let text = `Hi, I'm ${name}. I just completed the automation checker`;
+      if(wizAnswers.business) text += ` for my business (${wizAnswers.business})`;
+      text += ` and got a score of ${pct}/100. My biggest opportunity is ${biggestGap ? biggestGap.statusLabel : 'automation'}.`;
+      if(missingServices.length > 0) text += ` I'd like help with: ${missingServices.join(', ')}.`;
+      text += ` My contact: ${contact}. Please send my custom automation plan.`;
+      window.open(`https://wa.me/918882682042?text=${encodeURIComponent(text)}`, '_blank');
+    };
+  }
+
+  renderStep();
 </script>
+
 
 </body>
 </html>
