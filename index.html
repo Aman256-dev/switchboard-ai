@@ -1021,7 +1021,7 @@
             <button type="submit" id="sendWhatsapp">Send enquiry on WhatsApp →</button>
             <button type="button" id="sendEmail">Send enquiry by Email →</button>
           </div>
-          <p class="form-note">No phone number to share? Use the Email option — nothing is sent until you hit send in WhatsApp or your email app.</p>
+          <p class="form-note" id="emailStatus">No phone number to share? Use the Email option — nothing is sent until you hit send in WhatsApp or your email app.</p>
         </form>
       </div>
     </div>
@@ -1174,7 +1174,18 @@
     }
     const {name, text} = buildEnquiryText();
     const subject = `Automation enquiry from ${name}`;
+    const fullMessage = `To: AkRawat428@gmail.com\nSubject: ${subject}\n\n${text}`;
+    const emailStatus = document.getElementById('emailStatus');
+
+    // Copy the message so it's available even if no email app opens
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(fullMessage).catch(() => {});
+    }
+
     window.location.href = `mailto:AkRawat428@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
+
+    emailStatus.textContent = "We've copied your message to the clipboard. If an email app didn't open, just paste it into a new email to AkRawat428@gmail.com.";
+    emailStatus.style.color = 'var(--steel)';
   });
 
   // ROI calculator
